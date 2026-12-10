@@ -182,3 +182,5 @@ def contact_view(request):
 
 
 # GitHub update practice
+
+# Practising Git branch and merge
