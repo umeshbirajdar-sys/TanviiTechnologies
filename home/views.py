@@ -179,3 +179,6 @@ def contact_view(request):
         form = ContactForm()
 
     return render(request, 'home/contact.html', {'form': form})
+
+
+# GitHub update practice
